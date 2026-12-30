@@ -2,7 +2,11 @@
 
 **Version-pinned workshop:** `openai==3.76.1` · **Practical project:** ClaimCheck · Evidence-Constrained Invoice Triage
 
-[Open notebook](openai-python-sdk-practical-complete-guide.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/openai-python-sdk-practical-complete-guide) · [Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/openai.html) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Open notebook](openai-python-sdk-practical-complete-guide.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/openai-python-sdk-practical-complete-guide) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![OpenAI Python SDK API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/openai.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/openai.html)** — expand branches, search sections and inspect the learning tree.
 
 ## What is inside?
 
